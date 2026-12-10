@@ -28,9 +28,9 @@ Diante dos problemas levantados, combinamos / identificamos algumas necessidades
  1. [Modelo Entidade / Relacional](/docs/modelos.md#modelo-entidade--relacionamento)  
  2. [Modelo Relacional]()  
  3. Modelo Físico - SQL  
-  3.1. [Linguagem de Definição de Dados](/docs/scripts/001.ddl.sql)  
-  3.2. [Linguagem de Manipulação de Dados](/docs/scripts/002.dml.sql)  
-  3.3. [Linguagem de Consulta de Dados](/docs/scripts/003.dql.sql)  
+  3.1. [DDL - Linguagem de Definição de Dados](/docs/scripts/001.ddl.sql)  
+  3.2. [DML - Linguagem de Manipulação de Dados](/docs/scripts/002.dml.sql)  
+  3.3. [DQL - Linguagem de Consulta de Dados](/docs/scripts/003.dql.sql)  
 
  
  
