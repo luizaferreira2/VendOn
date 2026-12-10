@@ -22,4 +22,15 @@ Diante dos problemas levantados, combinamos / identificamos algumas necessidades
  - Roteamento automático dos itens: pratos vão para a tela da cozinha (KDS) e bebidas vão para a tela do bar.
  - Permitir o acompanhamento em tempo real do status de preparo de cada item e agilizar o fechamento/divisão da conta.
  - Cadastrar clientes para programas de fidelidade e histórico de pedidos.
+
+ # Projeto de Banco de Dados
+
+ 1. [Modelo Entidade / Relacional](/docs/modelos.md#modelo-entidade--relacionamento)  
+ 2. [Modelo Relacional]()  
+ 3. Modelo Físico - SQL  
+  3.1. [Linguagem de Definição de Dados](/docs/scripts/001.ddl.sql)  
+  3.2. [Linguagem de Manipulação de Dados](/docs/scripts/002.dml.sql)  
+  3.3. [Linguagem de Consulta de Dados](/docs/scripts/003.dql.sql)  
+
+ 
  
